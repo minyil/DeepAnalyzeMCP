@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "deepanalyze": {
+      "command": "python",
+      "args": ["server.py"],
+      "cwd": "${workspaceFolder}/mcp",
+      "description": "DeepAnalyze 智能數據分析 MCP 服務器",
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

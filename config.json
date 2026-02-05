@@ -1,0 +1,7 @@
+{
+  "api_url": "http://192.168.71.22:1234/v1/chat/completions",
+  "model_name": "DeepAnalyze-8B",
+  "max_rounds": 30,
+  "default_temperature": 0.1,
+  "default_max_tokens": 32768
+}
